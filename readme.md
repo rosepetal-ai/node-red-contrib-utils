@@ -80,3 +80,7 @@ Apache-2.0
 ## Author
 
 Rosepetal SL - https://www.rosepetal.ai
+
+## License
+
+Apache-2.0. Copyright 2025 Rosepetal. See [LICENSE](LICENSE).
